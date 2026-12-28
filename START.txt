@@ -1,0 +1,7 @@
+IRON PROGRESS 1.0
+
+Dateien: index.html, manifest.webmanifest, sw.js, Icons.
+Zum Testen index.html im Browser öffnen (lokale Speicherung abhängig vom Browser).
+Für eine installierbare PWA alle Dateien unverändert auf einen HTTPS-Webhosting-Platz hochladen. Die URL in Chrome auf Android öffnen und im Menü „App installieren“ wählen. Es ist kein App-Store-Konto erforderlich. Hosting kann je nach Anbieter kostenlos sein; vor Veröffentlichung Konditionen prüfen. Die Dateien enthalten keine Zugangsdaten. Die App speichert Daten lokal im Browser, nicht auf einem Server. Daten regelmäßig unter Setup exportieren. Bei Wechsel von Browser oder URL werden lokale Daten nicht automatisch übernommen.
+
+Version 1: Trainingspläne Pro Split und Heavy Duty, Satzprotokoll, Historie, einfache Auswertung, Gewicht, Ernährung manuell, Foto-Vorschau, externe Videosuche. Keine automatische Bilderkennung, keine integrierten Videos, kein automatischer Barcode-Scanner. Die App ist ein erster Prototyp; Auswertung basiert auf einfachen Regeln. Internet für externe Videos und erstmaliges Laden nötig. Keine KI-API und keine laufenden App-Abonnements enthalten.
